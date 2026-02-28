@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Art Space</string>
+
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <string name="art_title_1">Sailing Under the Bridge</string>
+    <string name="art_artist_1">Kat Kuan (2017)</string>
+
+    <string name="art_title_2">Starry Night</string>
+    <string name="art_artist_2">Vincent Van Gogh (1889)</string>
+
+    <string name="art_title_3">Abstract Lines</string>
+    <string name="art_artist_3">Lara Moon (2021)</string>
+</resources>
